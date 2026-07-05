@@ -2,9 +2,11 @@ export const site = {
   name: "韦少强",
   role: "高级前端工程师",
   description: "专注复杂系统前端架构与工程效率优化",
-  email: "wsy_1988@qq.com",
+  email: "1430558779@qq.com",
+  phone: "13077808992",
   location: "南宁，中国",
-  github: "",
+  github: "https://github.com/weishaoqiang",
+  resume: "/files/weishaoqiang-frontend-resume.pdf",
   juejin: "",
 };
 
