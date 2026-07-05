@@ -17,7 +17,7 @@ export default function AboutPage() {
   return <>
     <PageHero eyebrow="About me" title="关于我" subtitle="专注复杂系统前端架构与工程化落地的高级前端工程师" text="长期参与和主导企业级复杂系统建设，关注系统可维护性、工程效率、性能优化与团队协作。我更关注如何把复杂业务拆解成稳定、可扩展、可持续迭代的前端系统。" tags={["复杂系统", "架构设计", "工程化", "可视化", "团队协作"]} visual={<div className="relative overflow-hidden rounded-xl border border-blue-400/15 bg-[url('/assets/backgrounds/abstract-tech-section-bg.png')] bg-cover p-4"><div className="absolute inset-0 bg-[#020817]/55" /><div className="relative grid grid-cols-2 gap-3"><MetricCard value="10+" label="年开发经验" icon={Code2}/><MetricCard value="5+" label="年负责人经验" icon={Users}/><MetricCard value="1000+" label="设备管理经验" icon={Boxes}/><MetricCard value="30%+" label="效率提升" icon={Gauge}/></div></div>} />
     <section className="section"><div className="shell"><SectionHeading eyebrow="What I solve" title="我擅长解决的问题" /><div className="grid gap-4 lg:grid-cols-3">
-      <FeatureCard icon={Boxes} title="复杂系统建设" text="从业务复杂度出发，处理多模块、多角色、多终端与多数据源问题。" items={["设备管理平台","金融业务系统","后台管理系统","数字孪生系统"]} />
+      <FeatureCard icon={Boxes} title="复杂系统建设" text="从业务复杂度出发，处理多模块、多角色、多终端与多数据源问题。" items={["设备管理平台","后台管理系统","数字孪生系统"]} />
       <FeatureCard icon={GitBranch} title="前端架构与工程化" text="推动系统从能跑走向可维护、可扩展、可交付。" items={["微前端架构","多项目整合","CI/CD 自动化","工程体系建设"]} tone="cyan" />
       <FeatureCard icon={ChartNoAxesCombined} title="可视化与交互系统" text="具备数据大屏、地图、3D 模型交互和数字孪生经验。" items={["ECharts","Three.js","Cesium.js","LeafletJS"]} tone="violet" />
     </div></div></section>
