@@ -141,9 +141,9 @@ function MicroFrontendDiagram() {
 
 function PermissionDiagram() {
   const columns = [
-    { title: "角色（Role）", icon: Users, items: ["管理员", "运营", "运维", "访客"] },
-    { title: "权限（Permission）", icon: LockKeyhole, items: ["页面权限", "操作权限", "数据权限", "资源权限"] },
-    { title: "菜单（Menu）", icon: Menu, items: ["设备管理", "视频中心", "数据看板", "系统设置"] },
+    { title: "角色", icon: Users, items: ["管理员", "运营", "运维", "访客"] },
+    { title: "权限", icon: LockKeyhole, items: ["页面权限", "操作权限", "数据权限", "资源权限"] },
+    { title: "菜单", icon: Menu, items: ["设备管理", "视频中心", "数据看板", "系统设置"] },
   ];
   return (
     <>
