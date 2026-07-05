@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Boxes, ChartNoAxesCombined, Code2, Gauge, GitBranch, Layers3, ShieldCheck, Users } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { CTA, FeatureCard, MetricCard, SectionHeading } from "@/components/ui";
+import { site } from "@/data/site";
 
 export const metadata: Metadata = { title: "关于我", description: "韦少强，高级前端工程师，专注复杂系统与工程化落地。" };
 
@@ -31,7 +32,7 @@ export default function AboutPage() {
       <FeatureCard icon={Gauge} title="工程效率" text="用自动化、组件沉淀与 AI 工具减少重复劳动。" />
       <FeatureCard icon={ShieldCheck} title="稳定交付" text="关注性能、可维护性、协作效率与交付质量。" />
     </div>
-    <div className="glass mt-9 flex flex-col items-start justify-between gap-6 rounded-xl p-7 lg:flex-row lg:items-center"><div><h2 className="text-xl font-bold text-white">正在寻找能处理复杂前端系统的工程师？</h2><p className="mt-2 text-sm text-slate-400">欢迎进一步了解项目经验与合作方式。</p></div><div className="flex flex-wrap gap-3"><CTA href="/contact">联系我</CTA><CTA href="/projects" secondary>查看项目</CTA><CTA href="#" secondary disabled>简历整理中</CTA></div></div>
+    <div className="glass mt-9 flex flex-col items-start justify-between gap-6 rounded-xl p-7 lg:flex-row lg:items-center"><div><h2 className="text-xl font-bold text-white">正在寻找能处理复杂前端系统的工程师？</h2><p className="mt-2 text-sm text-slate-400">欢迎进一步了解项目经验与合作方式。</p></div><div className="flex flex-wrap gap-3"><CTA href="/contact">联系我</CTA><CTA href="/projects" secondary>查看项目</CTA><CTA href={site.resume} secondary>查看简历</CTA></div></div>
     </div></section>
   </>;
 }

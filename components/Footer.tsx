@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Code2, Mail, MapPin, GitBranch, FileText } from "lucide-react";
+import { Code2, Mail, MapPin, GitBranch, FileText, Phone } from "lucide-react";
 import { site } from "@/data/site";
 
 export function Footer() {
@@ -13,11 +13,12 @@ export function Footer() {
         </div>
         <div className="space-y-3 text-sm text-slate-400">
           <a className="flex items-center gap-3 hover:text-white" href={`mailto:${site.email}`}><Mail className="h-4 w-4" />{site.email}</a>
+          <a className="flex items-center gap-3 hover:text-white" href={`tel:${site.phone}`}><Phone className="h-4 w-4" />{site.phone}</a>
           <div className="flex items-center gap-3"><MapPin className="h-4 w-4" />{site.location}</div>
         </div>
         <div className="flex gap-3">
-          <span className="glass flex h-14 w-16 flex-col items-center justify-center rounded-xl text-[11px] text-slate-500"><GitBranch className="mb-1 h-5 w-5" />待补充</span>
-          <span className="glass flex h-14 w-16 flex-col items-center justify-center rounded-xl text-[11px] text-slate-500"><FileText className="mb-1 h-5 w-5" />整理中</span>
+          <a href={site.github} target="_blank" rel="noreferrer" className="glass flex h-14 w-16 flex-col items-center justify-center rounded-xl text-[11px] text-slate-300 transition hover:border-blue-400/40 hover:text-white"><GitBranch className="mb-1 h-5 w-5" />GitHub</a>
+          <Link href={site.resume} target="_blank" className="glass flex h-14 w-16 flex-col items-center justify-center rounded-xl text-[11px] text-slate-300 transition hover:border-blue-400/40 hover:text-white"><FileText className="mb-1 h-5 w-5" />简历下载</Link>
         </div>
       </div>
       <div className="shell mt-8 border-t border-white/5 pt-5 text-center text-xs text-slate-600">© {new Date().getFullYear()} 韦少强. All rights reserved.</div>
